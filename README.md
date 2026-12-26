@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/2aa489d0-21a8-4224-88d6-7022f3705d65" width="220" alt="Edelsam Logo">
 </p>
 
-<h1 align="center">EdelsDom</h1>
+<h1 align="center">Edelberto (Eddie) Ponce</h1>
 <p align="center"><i>IT Business Analyst | AI self Instructor | Offensive Security Driven</i></p>
 
 ---
