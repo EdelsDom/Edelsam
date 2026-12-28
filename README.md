@@ -17,7 +17,8 @@
 ### 🧐 Areas of Interest
 * **Artificial Intelligence** 
 * **Programming productive systems | optimize workflows**
-* **Web2 & Web3 Security (Offensive driven for a purple approach)** 
+* **Web2 (Offensive driven)**
+* **Web3 De-fi and security coming soon** 
 
 ### 🎯Goals
 * Build systems that help people to be more productive in their daily tasks regardless of the environment or industry. 
